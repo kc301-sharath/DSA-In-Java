@@ -1,3 +1,5 @@
+package Subtract_the_product_&_sumof_an_integer-1281;
+
 class Solution {
     public int subtractProductAndSum(int n) {
      int sum=0;
